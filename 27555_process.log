@@ -1,0 +1,18 @@
+[2026-04-16 04:39:04] [SUCCESS] 获取项目: Fork并克隆项目成功
+[2026-04-16 04:39:28] [SUCCESS] 阅读代码: 项目分析完成
+项目类型: MCP服务端项目
+编程语言: nodejs
+传输协议: stdio
+原包名: @cynicalsally/cli
+新包名: @iflow-mcp/w1ckedxt-cynicalsally-cli
+bin key: iflow-mcp_w1ckedxt-cynicalsally-cli
+[2026-04-16 04:40:06] [SUCCESS] 本地测试: 测试成功，检测到8个工具
+工具列表:
+1. sally_roast
+2. sally_explain
+3. sally_review_pr
+4. sally_refactor
+5. sally_brainstorm
+6. sally_frontend
+7. sally_marketing
+8. sally_usage
